@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.0.1",
-  "update_name": "v1.0.1 - New TC & Fee Receipt Update",
-  "details": "1. Naya TC format joda gaya hai.\n2. Fee Receipt aur reporting fast ki gayi hai.",
-  "download_url": "https://github.com/gtechsolutionit-dotcom/scl_update.json/releases/download/v1.0.1/SCL_MANAGE.exe"
+  "latest_version": "1.0.2",
+  "update_name": "v1.0.2 - Session Promotion & Fee Fix",
+  "details": "1. Session promotion mein category mapping fix kiya gaya hai.\n2. Fee receipt aur reporting speed behtar ki gayi hai.",
+  "download_url": "https://github.com/gtechsolutionit-dotcom/scl_update.json/releases/download/v1.0.2/SCL_MANAGE.exe"
 }
