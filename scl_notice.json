@@ -1,5 +1,5 @@
 {
-  "show_notice": "NO",
+  "show_notice": "YES",
   "title": "GTECH IT SOLUTION - Important Alert",
-  "message": "1. Aaj shaam 6 baje server maintenance rahega.\n2. Kaam ke baad daily backup zaroor check karein."
+  "message": "• Aaj shaam 6:00 baje server maintenance rahega.\n\n• Kripya kaam samay par save kar lein aur daily backup zaroor check karein.\n\n• Kisi bhi sahayata ke liye sampark karein: 7000087488."
 }
