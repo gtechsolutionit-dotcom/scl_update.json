@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.0.2",
-  "update_name": "v1.0.2 - Session Promotion & Fee Fix",
+  "latest_version": "1.0.3",
+  "update_name": "v1.0.3 - check karna hai update",
   "details": "1. Session promotion mein category mapping fix kiya gaya hai.\n2. Fee receipt aur reporting speed behtar ki gayi hai.",
-  "download_url": "https://github.com/gtechsolutionit-dotcom/scl_update.json/releases/download/v1.0.2/SCL_MANAGE.exe"
+  "download_url": "https://github.com/gtechsolutionit-dotcom/scl_update.json/releases/download/v1.0.3/SCL_MANAGE.exe"
 }
